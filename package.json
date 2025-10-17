@@ -1,0 +1,16 @@
+{
+  "name": "proj2",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "./dist/main.js",
+  "scripts": {
+    "start": "node ./dist/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.0"
+  }
+}

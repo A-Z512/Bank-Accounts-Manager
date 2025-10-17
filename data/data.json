@@ -1,0 +1,14 @@
+[
+  {
+    "accountType": "CurrentAccount",
+    "owner": "Azodi",
+    "accountNumber": 0,
+    "balance": 1000
+  },
+  {
+    "accountType": "SavingsAccount",
+    "owner": "Ange",
+    "accountNumber": 1,
+    "balance": 3000
+  }
+]
